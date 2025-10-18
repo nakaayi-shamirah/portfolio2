@@ -1,0 +1,47 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/profile.jpg') center/cover no-repeat;
+  min-height: 100vh;
+}
+
+h1, h2, h5 {
+  font-weight: 700;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.btn-warning {
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-warning:hover {
+  background-color: #ffcc00;
+}
+
+footer {
+  margin-top: 50px;
+}
+
+profile-img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2)
+}
+
+profile-picture{
+    text-align: center;
+    margin: 20px 0;
+}
